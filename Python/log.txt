@@ -1,0 +1,2 @@
+O valor da lista é igual a 94.74 
+ A lista tem 6 números
